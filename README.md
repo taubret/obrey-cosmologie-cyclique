@@ -10,15 +10,35 @@ Une action effective à 6 dimensions (1 temps, S³ × S²) admet une famille exa
 a(t) = R [d + sqrt(d²-1) cos(t/R)] avec rayon compact constant. Les trois équations d'Einstein
 indépendantes sont vérifiées. Le modèle n'est pas compatible avec les observations en l'état (voir Limites).
 
-## Contenu
-- `these/` : mémoire principal (35 p.)
-- `notes-geometriques/` : boule pulsante sur un huit, rotations et symétries, six dimensions
-- `annexes/` : résultats et démonstrations, dérivations symboliques, calculs numériques, codes, données
-- `video/` : scénario et notice de l'animation pédagogique (illustration, pas une simulation)
-- `code/` : scripts de vérification (à ajouter, voir `code/LISEZ_MOI.md`)
+## Par où commencer
+Lire `These_Obrey_Cosmologie_Cyclique.pdf` (35 pages). Le reste est complémentaire.
+
+## Contenu des fichiers
+**Mémoire principal**
+- `These_Obrey_Cosmologie_Cyclique.pdf`
+
+**Annexes techniques (numérotées 01 à 05)**
+- `01_Resultats_et_demonstrations.pdf`
+- `02_Derivations_et_controles_symboliques.pdf`
+- `03_Calculs_numeriques_et_controles.pdf`
+- `04_Codes_de_calcul_et_reproduction.pdf` (listings des codes)
+- `05_Donnees_figures_et_inventaire.pdf`
+
+**Notes géométriques (boule pulsante sur une courbe en huit, rotations, six dimensions)**
+- `Boule_pulsante_Transition_de_phase.pdf`
+- `Boule_pulsante_Seuils_Demonstrations.pdf`
+- `Etude_boule_pulsante_transitions_et_seuils.pdf`
+- `Du_mouvement_a_la_sphere.pdf`
+- `Rotations_et_symetries.pdf`
+- `Pourquoi_six_dimensions.pdf`
+
+**Vidéo pédagogique (scénario et notice, illustration et non simulation)**
+- `01_Script_Du_point_au_modele.pdf`
+- `02_Scenario_Un_univers_en_construction.pdf`
+- `03_Lisez_moi_Un_univers_en_construction.pdf`
 
 ## Reproduire les vérifications
-Python 3.10+ avec SymPy, mpmath, SciPy, NumPy (`pip install sympy mpmath scipy numpy`), puis lancer les scripts décrits dans `annexes/04_Codes_de_calcul_et_reproduction.pdf`.
+Python 3.10+ avec SymPy, mpmath, SciPy, NumPy (`pip install sympy mpmath scipy numpy`). Les listings et les instructions sont dans `04_Codes_de_calcul_et_reproduction.pdf`. Les scripts séparés seront ajoutés dans une prochaine version.
 
 ## Limites connues
 - L'interaction matière-flux est construite pour obtenir la solution ; son origine microscopique n'est pas établie.
