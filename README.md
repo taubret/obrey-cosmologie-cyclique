@@ -48,7 +48,7 @@ Python 3.10+ avec SymPy, mpmath, SciPy, NumPy (`pip install sympy mpmath scipy n
 - Contrôles de reproduction réalisés par l'auteur, sans expertise indépendante.
 
 ## Citer
-Aubret, T. (Obrey), *Cosmologie cyclique et dimensions supplémentaires*, v1.0, 2026. DOI : à compléter après dépôt Zenodo.
+Aubret, T. (Obrey), *Cosmologie cyclique et dimensions supplémentaires*, v1.0, 2026. DOI : 10.5281/zenodo.24851886.
 
 ## Licence
 Voir `LICENSE.md`.
