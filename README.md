@@ -38,12 +38,12 @@ Lire `These_Obrey_Cosmologie_Cyclique.pdf` (35 pages). Le reste est complémenta
 - `03_Lisez_moi_Un_univers_en_construction.pdf`
 
 ## Reproduire les vérifications
-Python 3.10+ avec SymPy, mpmath, SciPy, NumPy (`pip install sympy mpmath scipy numpy`). Les listings et les instructions sont dans `04_Codes_de_calcul_et_reproduction.pdf`. Les scripts séparés seront ajoutés dans une prochaine version.
+Python 3.10+ avec SymPy, mpmath, SciPy, NumPy (`pip install sympy mpmath scipy numpy`). Les listings et les instructions sont dans `04_Codes_de_calcul_et_reproduction.pdf`. Le test DESI est disponible séparément : `test_desi_lya.py`.
 
 ## Limites connues
 - L'interaction matière-flux est construite pour obtenir la solution ; son origine microscopique n'est pas établie.
 - Réglage de paramètres d'environ 1e-67 non expliqué.
-- H(z=2)/H0 = 1,73 contre 3,03 pour le modèle standard.
+- Exclu par la mesure BAO Lyman-α de DESI DR2 : D_M/D_H = 3,01 prédit contre 4,52 ± 0,08 mesuré (≈ 18σ). Voir `test_desi_lya.py`.
 - Stabilité générale, histoire thermique et valeur effective de la constante de gravitation non traitées.
 - Contrôles de reproduction réalisés par l'auteur, sans expertise indépendante.
 
