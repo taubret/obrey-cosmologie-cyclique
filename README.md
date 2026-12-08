@@ -16,6 +16,7 @@ Lire `These_Obrey_Cosmologie_Cyclique.pdf` (35 pages). Le reste est complémenta
 ## Contenu des fichiers
 **Mémoire principal**
 - `These_Obrey_Cosmologie_Cyclique.pdf`
+- `Addendum_Test_DESI.pdf` (confrontation à DESI DR2, déc. 2026)
 
 **Annexes techniques (numérotées 01 à 05)**
 - `01_Resultats_et_demonstrations.pdf`
